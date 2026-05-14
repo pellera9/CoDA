@@ -2,7 +2,7 @@
 
 # Core ML stack
 torch>=2.0.0
-transformers==4.49.0
+transformers==5.0.0rc3
 accelerate==0.34.2
 
 # API server
